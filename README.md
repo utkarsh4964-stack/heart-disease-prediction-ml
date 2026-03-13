@@ -83,22 +83,6 @@ Open the app in your browser:
 http://localhost:8501
 ```
 
----
-
-## Project Structure
-
-```
-heart-disease-prediction-ml
-│
-├── heart.csv                # Dataset
-├── heart_project.ipynb      # Model training notebook
-├── heart_model.pkl          # Saved trained model
-├── app.py                   # Streamlit web application
-└── README.md                # Project documentation
-```
-
----
-
 ## Technologies Used
 
 * Python
